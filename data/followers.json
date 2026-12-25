@@ -441,7 +441,7 @@
  },
  "did:plc:bf2nornqoub6elzjjyf4qlxx": {
   "first_seen": null,
-  "handle": "pcmobilegames.org",
+  "handle": "handle.invalid",
   "name": "PCMobileGames"
  },
  "did:plc:bftxtvsnzvuxsighqkyp7lnp": {
@@ -1639,11 +1639,6 @@
   "handle": "h-j-c.bsky.social",
   "name": "Hamish Crockett"
  },
- "did:plc:x3p5ttg2bi6yp5uwtnchvfuq": {
-  "first_seen": null,
-  "handle": "sadbut.bsky.social",
-  "name": ""
- },
  "did:plc:x7eqfhlkqyiimulfvprswedl": {
   "first_seen": null,
   "handle": "catherineacooper.bsky.social",
@@ -1808,11 +1803,6 @@
   "first_seen": null,
   "handle": "dale98anderson.bsky.social",
   "name": "Dale"
- },
- "did:plc:zpwjd4nl3jx27ezuqtyly42y": {
-  "first_seen": null,
-  "handle": "lukeritson.bsky.social",
-  "name": "Luke Ritson"
  },
  "did:plc:zsijl5jqee23m27x765afndm": {
   "first_seen": null,
