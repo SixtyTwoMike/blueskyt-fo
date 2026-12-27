@@ -10,3 +10,4 @@ Accounts that stopped following @sixtytwomike.bsky.social, newest at the bottom.
 | 2026-12-15 13:59 | [@mcdeathbruger.bsky.social](https://bsky.app/profile/did:plc:cs4ofrnzdqobceywpkzhvmff) | Tony🫘 | before tracking began | Unfollowed (or blocked you) |
 | 2026-12-25 22:58 | [@sadbut.bsky.social](https://bsky.app/profile/did:plc:x3p5ttg2bi6yp5uwtnchvfuq) |  | before tracking began | Unfollowed (or blocked you) |
 | 2026-12-25 22:58 | [@lukeritson.bsky.social](https://bsky.app/profile/did:plc:zpwjd4nl3jx27ezuqtyly42y) | Luke Ritson | before tracking began | Unfollowed (or blocked you) |
+| 2026-12-27 05:49 | [@uncivil-s.bsky.social](https://bsky.app/profile/did:plc:3p4vjst4dam54g2qjgdw2o4k) |  | before tracking began | Unfollowed (or blocked you) |
